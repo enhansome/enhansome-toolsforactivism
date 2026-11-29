@@ -171,7 +171,7 @@
                 "id": 2731301,
                 "language": "Ruby",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-28T17:09:35Z",
+                "last_commit": "2026-11-29T08:32:11Z",
                 "open_issues": 74,
                 "owner": "loomio",
                 "repo": "loomio",
@@ -221,10 +221,10 @@
                 "language": null,
                 "license": "MPL-2.0",
                 "last_commit": "2026-11-27T16:03:56Z",
-                "open_issues": 12005,
+                "open_issues": 12017,
                 "owner": "brave",
                 "repo": "brave-browser",
-                "stars": 24329,
+                "stars": 24340,
                 "topics": [
                   "brave",
                   "browser",
@@ -375,7 +375,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:13:02.709Z",
+    "last_updated": "2026-11-29T17:12:52.289Z",
     "original_repository_info": {
       "archived": false,
       "description": "growing list of digital tools for activism things",
