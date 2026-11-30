@@ -171,8 +171,8 @@
                 "id": 2731301,
                 "language": "Ruby",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-29T08:32:11Z",
-                "open_issues": 74,
+                "last_commit": "2026-11-30T20:51:55Z",
+                "open_issues": 52,
                 "owner": "loomio",
                 "repo": "loomio",
                 "stars": 2636,
@@ -220,11 +220,11 @@
                 "id": 110178895,
                 "language": null,
                 "license": "MPL-2.0",
-                "last_commit": "2026-11-27T16:03:56Z",
-                "open_issues": 12017,
+                "last_commit": "2026-11-30T20:22:40Z",
+                "open_issues": 12020,
                 "owner": "brave",
                 "repo": "brave-browser",
-                "stars": 24340,
+                "stars": 24355,
                 "topics": [
                   "brave",
                   "browser",
@@ -375,7 +375,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T17:12:52.289Z",
+    "last_updated": "2026-11-30T21:41:55.887Z",
     "original_repository_info": {
       "archived": false,
       "description": "growing list of digital tools for activism things",
@@ -387,7 +387,7 @@
       "open_issues": 35,
       "owner": "drewrwilson",
       "repo": "toolsforactivism",
-      "stars": 1072,
+      "stars": 1071,
       "topics": []
     },
     "original_repository_sha": "3eac4a79ceb911f3abf36ea4509001843e8b9b16",
